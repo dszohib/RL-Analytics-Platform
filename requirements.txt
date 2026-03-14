@@ -1,0 +1,6 @@
+datasets
+pandas
+numpy
+plotly
+streamlit
+scikit-learn
